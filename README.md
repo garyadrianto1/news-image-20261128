@@ -5,10 +5,10 @@
 [![reward](https://make.fun/badge/news-image-20261128/garyadrianto1/news-image-20261128/reward.svg)](https://make.fun/c/news-image-20261128)
 
 A single 1024×1024 image summing up Saturday 28 November 2026 world news:
-27 stories — 3 leads (the Myanmar airstrikes, the Kunar school blast,
-Taiwan's elections and nuclear referendum), 10 medium stories and 14
-also-on items — plus a world map with numbered pins, a numbers band, and a
-DATE CHECK box naming eight stories that look like 28 November news but
+36 stories — 3 leads (the Myanmar airstrikes, the Kunar school blast,
+Taiwan's elections and nuclear referendum), 12 medium stories and 21
+also-on items — plus a world map with 17 numbered pins, a numbers band, and a
+DATE CHECK box naming eleven stories that look like 28 November news but
 are not.
 
 `main.py` (Python standard library only) copies `entry.png` to
